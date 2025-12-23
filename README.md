@@ -1,5 +1,5 @@
 FAISS Search Monitor - Cache Side-Channel Attack (Flush+Reload)
-This project demonstrates a Flush+Reload side-channel attack targeting a RAG (Retrieval-Augmented Generation) system utilizing the FAISS vector database. By monitoring CPU cache hits at specific memory offsets, we can detect when the victim performs a search query without having direct access to the process memory.
+This project explores the security vulnerabilities of Retrieval-Augmented Generation (RAG) systems. By utilizing the Flush+Reload technique, the project monitors shared library memory offsets in FAISS to detect query execution. 
 
 System Specifications:
     The experiment was conducted in the following environment:
